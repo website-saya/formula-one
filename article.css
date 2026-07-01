@@ -1,0 +1,22 @@
+body{
+    background-color:#f8f9fa
+}
+
+.card{
+    transition:0.3s;
+    border:none;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0,3);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+footer{
+    margin-top:50px;
+}

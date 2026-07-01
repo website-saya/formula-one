@@ -1,0 +1,28 @@
+body{
+    background:#f4f4f4;
+}
+
+
+
+h1{
+    color: #d90429;
+    font-weight:bold;
+}
+
+
+
+.card{
+    transition:0.3s;
+}
+
+
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+
+
+footer{
+    margin-top:50px;
+}
